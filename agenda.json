@@ -2,51 +2,6 @@
   "status": "success",
   "events": [
     {
-      "id": 4,
-      "title": "Résume mon agenda pour aujourd'hui",
-      "date": "2026-10-26",
-      "time": "",
-      "description": "Créé via interaction Persée",
-      "person_name": "",
-      "status": "scheduled"
-    },
-    {
-      "id": 7,
-      "title": "Résume mon agenda pour aujourd'hui",
-      "date": "2026-10-26",
-      "time": "",
-      "description": "Créé via interaction Persée",
-      "person_name": "Axel",
-      "status": "scheduled"
-    },
-    {
-      "id": 6,
-      "title": "TEST 2 @Axel @Jean-Étienne",
-      "date": "2026-10-26",
-      "time": "14:30",
-      "description": "Lieu: APPART METZ",
-      "person_name": "Jean-Étienne, Adèle, Axel",
-      "status": "scheduled"
-    },
-    {
-      "id": 5,
-      "title": "TITRE TEST",
-      "date": "2026-10-28",
-      "time": "18:00",
-      "description": "TEST (Lieu: MAISON)",
-      "person_name": "Jean-Étienne, Nathalie, Jean-Joël",
-      "status": "scheduled"
-    },
-    {
-      "id": 8,
-      "title": "RDV Médical Jean-Joël (Metz)",
-      "date": "2026-11-25",
-      "time": "15:00",
-      "description": "RDV médical pour Jean-Joël à Metz (Lieu: Metz)",
-      "person_name": "Jean-Étienne, Nathalie, Jean-Joël",
-      "status": "scheduled"
-    },
-    {
       "id": 10,
       "title": "Consultation Neurologie Jean-Joël",
       "date": "2026-12-15",
@@ -222,5 +177,5 @@
       "notes": "Nièce de la famille. S'adresser à elle avec tendresse, attention et bienveillance."
     }
   ],
-  "last_updated": "26/10/2026 10:22:07"
+  "last_updated": "10/12/2026 22:55:33"
 }
